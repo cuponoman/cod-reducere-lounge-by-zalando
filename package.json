@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-lounge-by-zalando",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Lounge by Zalando",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "lounge-by-zalando",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-lounge-by-zalando.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/lounge-by-zalando"
+}

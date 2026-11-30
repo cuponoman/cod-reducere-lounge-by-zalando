@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Cuvinte cheie: [voucher Lounge By Zalando](https://cuponoman.ro/magazin/lounge-by-zalando), [cupon Lounge By Zalando](https://cuponoman.ro/magazin/lounge-by-zalando), [cod promotional Lounge By Zalando](https://cuponoman.ro/magazin/lounge-by-zalando), [cod reducere Lounge By Zalando](https://cuponoman.ro/magazin/lounge-by-zalando) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/lounge-by-zalando](https://cuponoman.ro/magazin/lounge-by-zalando)...
